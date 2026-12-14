@@ -4,6 +4,8 @@
 // deadpan tag, so v2 stages one: a neighbour's toddler, shoes
 // hidden in the oven, and the single word "Again" doing the
 // work of a whole history. Short, picturable, nobody's cliché.
+// Revision: kept the oven (not the freezer) — shoes in an oven
+// is the detail people repeat back, which is the memory point.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LIMIT = 200;
