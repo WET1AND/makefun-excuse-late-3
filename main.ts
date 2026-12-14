@@ -1,14 +1,15 @@
-// Funniest excuse for being late, cap 200 chars.
-// Judged on funny-fast, specific absurd detail, deadpan surprise, brevity.
-// Chosen angle: not traffic, not the alarm clock. The speaker was on time
-// and chose lateness after remembering the room, with the concrete image
-// of circling the block twice. It is the excuse nobody would dare say out
-// loud, delivered flat, and it ends on the small human word "courage".
-// Parent review: agreed; circling the block twice is the concrete
-// detail that separates it from generic honesty jokes.
+// Iteration v2 (2026-12-14): v1 ranked 2870/4099 in round 2.
+// The circling-the-block honesty angle read as melancholy, not
+// funny. Winner samples favour a concrete absurd scene with a
+// deadpan tag, so v2 stages one: a neighbour's toddler, shoes
+// hidden in the oven, and the single word "Again" doing the
+// work of a whole history. Short, picturable, nobody's cliché.
 import { mkdirSync, writeFileSync } from "node:fs";
+
 const LIMIT = 200;
-const line = "I was on time, remembered who I'd be meeting, and circled the block twice for courage.";
+const line =
+  "Sorry I'm late — my neighbor's toddler hid my shoes in the oven. Again.";
+
 if (line.length > LIMIT) throw new Error("entry too long: " + line.length);
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
